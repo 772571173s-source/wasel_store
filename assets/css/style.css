@@ -1,0 +1,123 @@
+/* 🔥 تحسين الكروت */
+.product-card {
+    transition: 0.3s;
+    border-radius: 15px;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* 🔥 الصور */
+.product-img {
+    height: 250px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.product-card:hover .product-img {
+    transform: scale(1.05);
+}
+
+/* 🔥 السلايدر */
+.carousel img {
+    border-radius: 10px;
+}
+/* 🔥 صورة السلايدر */
+.slider-img {
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* 🔥 طبقة تغميق */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    border-radius: 10px;
+}
+
+/* 🔥 النص */
+.carousel-caption {
+    bottom: 20%;
+}
+
+.carousel-caption h2 {
+    font-size: 2.5rem;
+}
+/* 🔥 كرت السلايدر */
+.slider-card {
+    border-radius: 15px;
+}
+
+/* 🔥 تحسين الفورم */
+.form-control {
+    border-radius: 10px;
+}
+
+/* 🔥 Navbar أنعم */
+.navbar {
+    backdrop-filter: blur(10px);
+}
+
+/* 🔥 سلايدر أفخم */
+#mainSlider img {
+    height: 500px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.carousel-caption {
+    background: rgba(0,0,0,0.4);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* 🔥 كروت المنتجات */
+.product-card {
+    transition: 0.3s ease;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.product-img {
+    height: 260px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.product-card:hover .product-img {
+    transform: scale(1.05);
+}
+
+/* 🔥 صورة المنتج الكبيرة */
+.product-img-big {
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* 🔥 صندوق المعلومات */
+.product-info {
+    background: #fff;
+    border-radius: 15px;
+}
+
+/* 🔥 تحسين زر السلة */
+.btn-success {
+    transition: 0.3s;
+}
+
+.btn-success:hover {
+    transform: scale(1.02);
+}
